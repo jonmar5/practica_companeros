@@ -11,8 +11,9 @@ package es.daw.practica_companeros;
 public class Practica_companeros {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
-        System.out.print("Pequeños inicios \n\n crean grandes destinos");
-        System.out.print("Gdnadaad `jddadfdajl");
+        System.out.println("Hola, Mundo!");
+        System.out.print("Pequeños inicios \nCrean grandes destinos!\n");
+        System.out.println("Sólo es posible alcanzar los grandes destinos con mucha constancia!!");
+        System.out.println("Juntos podemos construir un futuro!");
     }
 }
